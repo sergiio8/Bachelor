@@ -1,0 +1,1 @@
+This repository contains the source code for a Java application designed to manage the operational and administrative workflows of a pizzeria. The project focuses on applying software engineering principles, design patterns, and a clean architecture.
