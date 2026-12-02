@@ -2,7 +2,7 @@
 
 This repository contains point-in-time snapshots of selected coursework and software projects from my bachelor's studies. Each project remains an independent repository; its upstream repository is the canonical source.
 
-Snapshots contain tracked project files and preserve each project's README and license where present. They omit Git metadata, untracked files, caches, environments, build outputs, compiled executables, generated datasets and results, saved notebook outputs, local runtime data, macOS metadata, and secrets. For PlantsVSZombies and PhysicsSimulator, source files and resources were extracted from their tracked submission archives; the generated archives and output data are not included.
+Snapshots contain tracked project files and preserve each project's README and license where present. Tracked notebooks are copied unchanged, including saved cell outputs. Snapshots omit Git metadata, untracked files, caches, environments, build outputs, compiled executables, generated datasets and standalone result files, local runtime data, macOS metadata, and secrets. For PlantsVSZombies and PhysicsSimulator, source files and resources were extracted from their tracked submission archives; the generated archives and output data are not included.
 
 ## Academic coursework
 
